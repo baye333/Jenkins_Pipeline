@@ -6,7 +6,7 @@ pipeline {
   agent {
     docker {
       image 'bayelahad/maven-jenkins-agent:v1'
-      args '--user root -v /var/run/docker.sock:/var/run/docker.sock'
+      args '--user root --add-host=host.docker.internal:host-gateway -v /var/run/docker.sock:/var/run/docker.sock'
     }
   }
 
@@ -17,7 +17,7 @@ pipeline {
     DOCKER_IMAGE = "bayelahad/ultimate-cicd:${BUILD_NUMBER}"
     GIT_REPO_NAME = "Jenkins_Pipeline"
     GIT_USER_NAME = "baye333"
-    // SONAR_URL vient de Jenkins (global env var)
+    SONAR_URL = 'http://host.docker.internal:9000'
   }
 
   ////////////////////////////////////////////////////////////////////////////
