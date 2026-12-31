@@ -60,3 +60,4 @@ WARNING: Unmatched cancel notification for request id 45
 2026.12.31 11:31:47 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
 2026.12.31 11:32:02 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
 2026.12.31 11:44:23 WARN  no build target for: D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java
+2026.12.31 12:31:28 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
