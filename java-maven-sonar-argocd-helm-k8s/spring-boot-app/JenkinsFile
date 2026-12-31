@@ -78,10 +78,10 @@ pipeline {
           }
 
           // TAG latest
-          sh "docker tag ${DOCKER_IMAGE} donald284/ultimate-cicd:latest"
+          sh "docker tag ${DOCKER_IMAGE} bayelahad/ultimate-cicd:latest"
 
           docker.withRegistry('https://index.docker.io/v1/', "docker-cred") {
-            docker.image("donald284/ultimate-cicd:latest").push()
+            docker.image("bayelahad/ultimate-cicd:latest").push()
           }
         }
       }
