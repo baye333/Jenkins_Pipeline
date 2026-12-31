@@ -5,7 +5,7 @@ pipeline {
   ////////////////////////////////////////////////////////////////////////////
   agent {
     docker {
-      image 'donald284/maven-jenkins-agent:v3'
+      image 'bayelahad/maven-jenkins-agent:v1'
       args '--user root -v /var/run/docker.sock:/var/run/docker.sock'
     }
   }
@@ -14,9 +14,9 @@ pipeline {
   // VARIABLES GLOBALES
   ////////////////////////////////////////////////////////////////////////////
   environment {
-    DOCKER_IMAGE = "donald284/ultimate-cicd:${BUILD_NUMBER}"
-    GIT_REPO_NAME = "Formation-Devops"
-    GIT_USER_NAME = "donaldte"
+    DOCKER_IMAGE = "bayelahad/ultimate-cicd:${BUILD_NUMBER}"
+    GIT_REPO_NAME = "Jenkins_Pipeline"
+    GIT_USER_NAME = "baye333"
     // SONAR_URL vient de Jenkins (global env var)
   }
 
@@ -40,7 +40,7 @@ pipeline {
     stage('1. Build et Tests (Maven)') {
       steps {
         sh """
-          cd Jenkins-Zero-To-Hero/java-maven-sonar-argocd-helm-k8s/spring-boot-app
+          cd java-maven-sonar-argocd-helm-k8s/spring-boot-app
           mvn clean package
         """
       }
@@ -53,7 +53,7 @@ pipeline {
       steps {
         withCredentials([string(credentialsId: 'sonarqube', variable: 'SONAR_AUTH_TOKEN')]) {
           sh """
-            cd Jenkins-Zero-To-Hero/java-maven-sonar-argocd-helm-k8s/spring-boot-app
+            cd java-maven-sonar-argocd-helm-k8s/spring-boot-app
             mvn sonar:sonar \
               -Dsonar.login=$SONAR_AUTH_TOKEN \
               -Dsonar.host.url=${env.SONAR_URL}
@@ -69,7 +69,7 @@ pipeline {
       steps {
         script {
           sh """
-            cd Jenkins-Zero-To-Hero/java-maven-sonar-argocd-helm-k8s/spring-boot-app
+            cd java-maven-sonar-argocd-helm-k8s/spring-boot-app
             docker build -t ${DOCKER_IMAGE} .
           """
 
@@ -104,13 +104,13 @@ pipeline {
             git clone https://github.com/${GIT_USER_NAME}/${GIT_REPO_NAME}.git "\$REPO_DIR"
             cd "\$REPO_DIR"
 
-            git config user.email "donaldtedom0@gmail.com"
-            git config user.name "donaldte"
+            git config user.email "bayelahaddia792@gmail.com"
+            git config user.name "baye333"
 
-            sed -i "s#image: donald284/ultimate-cicd:.*#image: donald284/ultimate-cicd:${BUILD_NUMBER}#" \
-              Jenkins-Zero-To-Hero/java-maven-sonar-argocd-helm-k8s/spring-boot-app-manifests/deployment.yml
+            sed -i "s#image: bayelahad/ultimate-cicd:.*#image: bayelahad/ultimate-cicd:${BUILD_NUMBER}#" \
+              java-maven-sonar-argocd-helm-k8s/spring-boot-app-manifests/deployment.yml
 
-            git add Jenkins-Zero-To-Hero/java-maven-sonar-argocd-helm-k8s/spring-boot-app-manifests/deployment.yml
+            git add java-maven-sonar-argocd-helm-k8s/spring-boot-app-manifests/deployment.yml
 
             if git diff --staged --quiet; then
               echo "Aucun changement → rien à pousser"
