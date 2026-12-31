@@ -1,0 +1,21 @@
+# Maven build output
+**/target/
+
+# Java and IDE files
+*.class
+*.iml
+.idea/
+.classpath
+.project
+.settings/
+
+# Metals (Scala/Java language server)
+.metals/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db

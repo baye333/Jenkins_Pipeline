@@ -42,3 +42,21 @@ WARNING: Unmatched cancel notification for request id 12
 2026.12.31 01:04:39 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
 2026.12.31 01:04:40 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
 2026.12.31 01:05:00 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
+déc. 31, 2026 11:28:07 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.31 11:31:30 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
+2026.12.31 11:31:30 WARN  no build target for: D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java
+déc. 31, 2026 11:31:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 45
+2026.12.31 11:31:30 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
+2026.12.31 11:31:30 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
+2026.12.31 11:31:30 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
+2026.12.31 11:31:30 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
+2026.12.31 11:31:32 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
+2026.12.31 11:31:34 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
+2026.12.31 11:31:37 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
+2026.12.31 11:31:46 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
+2026.12.31 11:31:46 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
+2026.12.31 11:31:47 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
+2026.12.31 11:32:02 INFO  no build target found for D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java. Using fallback presentation compiler.
+2026.12.31 11:44:23 WARN  no build target for: D:\MonEspace\Documents\Jenkins-pipeline\java-maven-sonar-argocd-helm-k8s\spring-boot-app\src\main\java\com\donald\StartApplication.java
