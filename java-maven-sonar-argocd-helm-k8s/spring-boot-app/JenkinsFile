@@ -6,8 +6,16 @@ pipeline {
   agent {
     docker {
       image 'bayelahad/maven-jenkins-agent:v1'
-      args '--user root --add-host=host.docker.internal:host-gateway -v /var/run/docker.sock:/var/run/docker.sock'
+      args '--user root --add-host=host.docker.internal:host-gateway -v /var/run/docker.sock:/var/run/docker.sock -v maven-cache:/root/.m2 -v sonar-cache:/root/.sonar'
     }
+  }
+
+  ////////////////////////////////////////////////////////////////////////////
+  // OPTIONS
+  ////////////////////////////////////////////////////////////////////////////
+  options {
+    skipDefaultCheckout(true)   // le checkout est déjà fait à l'étape 0
+    disableConcurrentBuilds()   // le cache Maven est partagé entre les builds
   }
 
   ////////////////////////////////////////////////////////////////////////////
@@ -41,7 +49,7 @@ pipeline {
       steps {
         sh """
           cd java-maven-sonar-argocd-helm-k8s/spring-boot-app
-          mvn clean package
+          mvn -B -ntp clean package
         """
       }
     }
@@ -54,7 +62,7 @@ pipeline {
         withCredentials([string(credentialsId: 'sonarqube', variable: 'SONAR_AUTH_TOKEN')]) {
           sh '''
             cd java-maven-sonar-argocd-helm-k8s/spring-boot-app
-            mvn org.sonarsource.scanner.maven:sonar-maven-plugin:3.11.0.3922:sonar \
+            mvn -B -ntp org.sonarsource.scanner.maven:sonar-maven-plugin:3.11.0.3922:sonar \
               -Dsonar.login="$SONAR_AUTH_TOKEN" \
               -Dsonar.host.url="$SONAR_URL"
           '''
