@@ -13,7 +13,7 @@ public class StartApplication {
     @GetMapping("/")
     public String index(final Model model) {
         model.addAttribute("title", "j'ai deploye avec success une application spring boot avec maven");
-        model.addAttribute("msg", "cette application est deployée sur un cluster k8s avec argocd");
+        model.addAttribute("msg", "cette application est deployée sur un cluster k8s avec argocd par lahad");
         return "index";
     }
 
